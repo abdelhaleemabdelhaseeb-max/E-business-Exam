@@ -1,0 +1,8 @@
+{
+  "name": "Remix Electronic Business Exam Bank",
+  "description": "Interactive 350-question exam prep and study bank covering 10 weeks of Electronic Business and Electronic Commerce with per-week grading, option shuffling, instant practice feedback, bookmarks, and a global breakdown dashboard.\nI want the menus and controls inside it, and everything else, in Arabic, but all the questions, generally speaking, and any question that was, had to be in English only.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
